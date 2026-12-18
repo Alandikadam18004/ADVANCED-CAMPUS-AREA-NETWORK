@@ -43,5 +43,5 @@ It integrates multiple networking concepts such as VLANs, routing protocols, acc
 
 ---
 
-👨‍💻 **Developed by:** [Your Name]  
+👨‍💻 **Developed by:** Alandi kadam  
 📅 **Year:** 2025
